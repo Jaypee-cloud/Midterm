@@ -1,0 +1,106 @@
+       /* 1. White Background Base */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff; /* Solid White Background */
+            color: #333333; /* Darker text for readability on white */
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* 2. Horizontal Navbar (Matching your Image) */
+        .navbar {
+            background-color: white !important;
+            padding: 15px 0;
+            border-bottom: 1px solid #eaeaea;
+            z-index: 1000;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            color: #333 !important;
+            font-size: 1.5rem;
+            margin-left: 20px;
+        }
+        .navbar-brand span {
+            color: #007bff;
+        }
+        .nav-link {
+            color: #555 !important;
+            font-weight: 500;
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: #007bff !important;
+        }
+
+        /* 3. Occupied Glassmorphism Box with 1 margin */
+        .content-wrapper {
+            padding: 1rem; /* This creates the 1-margin look around the edges */
+            min-height: calc(100vh - 72px); /* Fill screen height minus navbar */
+        }
+
+        .glass-box {
+            /* Adjusted for visibility on a white background */
+            background: rgba(248, 249, 250, 0.8); 
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 4rem 2rem;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            width: 100%;
+            height: 100%;
+        }
+
+        h3 {
+            color: #222;
+            letter-spacing: 1px;
+            font-style: oblique;
+            font-family: 'Snell Roundhand', cursive;
+            margin-top: 40px;
+            border-left: 4px solid #007bff;
+            padding-left: 15px;
+        }
+
+        /* 4. Profile UI Elements */
+        .img-box {
+            width: 240px;
+            height: 240px;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            border: 6px solid white;
+        }
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .custom-card {
+            background: white;
+            border: 1px solid #eee;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        .custom-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.05);
+            border-color: #007bff;
+        }
+
+        #status-pill {
+            background: #eef6ff;
+            color: #007bff;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    
