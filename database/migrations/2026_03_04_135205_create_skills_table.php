@@ -24,9 +24,9 @@ return new class extends Migration
 {
     Schema::create('skills', function (Blueprint $table) {
         $table->id();
-        $table->string('name'); // e.g., "Programming Languages" [cite: 299]
-        $table->string('category'); // e.g., "Technical", "Soft", or "Personal" [cite: 297, 315]
-        $table->text('description')->nullable(); // e.g., "C++, Java, PHP, JavaScript" [cite: 300]
+        $table->string('name'); 
+        $table->string('category'); 
+        $table->text('description')->nullable(); 
         $table->integer('level')->default(100); 
         $table->timestamps();
     });
